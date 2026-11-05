@@ -11,7 +11,8 @@ directly — no gradients — and does the repair hold on held-out configs?
   `scripts/probe_mt_gap.py`): scored against the old single-step targets, G pass drops to
   53%. A direct EGIM fit reaches 91% G pass, and 175 of the net's 218 G failures are
   reachable — so the failure is the network's inverse error, and each of those configs
-  has a known correct answer (the oracle fit). Repair target = those reachable configs.
+  is known to be reachable (oracle parameters are not unique, so repairs are scored on
+  K/G outputs only). Repair target = those reachable configs.
 - **Baselines:** unchanged net · gradient fine-tune on the same diagnostic budget ·
   retrain with the fix the diagnosis points to (the corrected-targets retrain touches
   only 500 of 55,500 training samples, so it is kept as a control at most).

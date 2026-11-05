@@ -1,22 +1,27 @@
-"""Probe: does single- vs two-step MT explain the G_eff gap? Read-only on both source trees."""
+"""Probe: does single- vs two-step MT explain the G_eff gap?
+
+Run from repo root: python scripts/probe_mt_gap.py
+Expected (2026-11-05): net vs two-step K pass 81.6% / G pass 56.4%; oracle G 91.4%;
+218 net G fails, 175 oracle-reachable. Subject files: src/subject/PROVENANCE.md.
+"""
 import sys, time, importlib.util
+from pathlib import Path
 sys.dont_write_bytecode = True
 import numpy as np, torch
 from scipy.optimize import minimize
 
-N = "C:/Users/suman/Desktop/Docs/Job/Thesis/Thesis_Final/Thesis_Project/nn/src/csa"
-A = "C:/Users/suman/Desktop/Docs/Job/Projects/_archive/PINN-for-composite-interface-identification"
+S = Path(__file__).resolve().parent.parent / "src" / "subject"
 
 def load(name, path):
     spec = importlib.util.spec_from_file_location(name, path)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 
-tl2 = load("tl2", f"{N}/physics/three_layer_interphase.py")      # two-step (fixed 2026-02-24)
-tl1 = load("tl1", f"{A}/src/physics/three_layer_interphase.py")  # single-step (pre-fix)
-egim = load("egim", f"{N}/physics/extended_interface.py")
-pinn = load("pinn", f"{N}/models/pinn.py")
+tl2 = load("tl2", S / "three_layer_interphase.py")              # two-step (fixed 2026-02-24)
+tl1 = load("tl1", S / "three_layer_interphase_single_step.py")  # single-step (pre-fix)
+egim = load("egim", S / "extended_interface.py")
+pinn = load("pinn", S / "pinn.py")
 
-ck = torch.load(f"{A}/checkpoints/v2/pinn_best.pt", map_location="cpu", weights_only=False)
+ck = torch.load(S / "checkpoints" / "pinn_best.pt", map_location="cpu", weights_only=False)
 model = pinn.PINN(hidden_dims=(256, 256, 256), norm_params=ck.get("norm_params"))
 model.load_state_dict(ck["model_state_dict"]); model.eval()
 

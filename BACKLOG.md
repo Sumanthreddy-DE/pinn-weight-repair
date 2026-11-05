@@ -24,7 +24,7 @@ _(none yet)_
 
 ## Open — S2 (UX gap, polish, deferred decisions)
 
-_(none yet)_
+- [ ] **S2 · remote-visibility** — Decide public vs private GitHub remote before the first results are committed. Thesis repo is public; this one will hold copied thesis checkpoints and results — no unverifiable claims if public. (found 2026-11-05, claude-lab session)
 
 ---
 

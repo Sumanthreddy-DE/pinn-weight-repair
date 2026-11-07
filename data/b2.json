@@ -1,0 +1,23 @@
+{
+  "epochs": 500,
+  "seed": 20261106,
+  "training_seconds": 1799.8157223588787,
+  "resumed_epochs": 0,
+  "scores": {
+    "dev": {
+      "K_pass": 0.936,
+      "G_pass": 0.9,
+      "both": 0.896
+    },
+    "test": {
+      "K_pass": 0.94,
+      "G_pass": 0.902,
+      "both": 0.9
+    },
+    "ood": {
+      "K_pass": 0.94,
+      "G_pass": 0.895,
+      "both": 0.885
+    }
+  }
+}

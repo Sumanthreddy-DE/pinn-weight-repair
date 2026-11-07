@@ -1,0 +1,78 @@
+{
+  "steps": 5,
+  "stop_reason": "stagnation",
+  "history": [
+    {
+      "step": 0,
+      "score": {
+        "K_pass": 0.812,
+        "G_pass": 0.568,
+        "both": 0.548
+      }
+    },
+    {
+      "step": 1,
+      "loss": 0.055447397725133504,
+      "score": {
+        "K_pass": 0.246,
+        "G_pass": 0.19,
+        "both": 0.076
+      }
+    },
+    {
+      "step": 2,
+      "loss": 0.051404236750962895,
+      "score": {
+        "K_pass": 0.71,
+        "G_pass": 0.606,
+        "both": 0.554
+      }
+    },
+    {
+      "step": 3,
+      "loss": 0.04231155829818945,
+      "score": {
+        "K_pass": 0.314,
+        "G_pass": 0.34,
+        "both": 0.188
+      }
+    },
+    {
+      "step": 4,
+      "loss": 0.04505361419123506,
+      "score": {
+        "K_pass": 0.498,
+        "G_pass": 0.444,
+        "both": 0.312
+      }
+    },
+    {
+      "step": 5,
+      "loss": 0.04084932349147351,
+      "score": {
+        "K_pass": 0.774,
+        "G_pass": 0.588,
+        "both": 0.55
+      }
+    }
+  ],
+  "training_seconds": 5.83359464793466,
+  "scores": {
+    "dev": {
+      "K_pass": 0.774,
+      "G_pass": 0.588,
+      "both": 0.55
+    },
+    "test": {
+      "K_pass": 0.762,
+      "G_pass": 0.576,
+      "both": 0.53
+    },
+    "ood": {
+      "K_pass": 0.66,
+      "G_pass": 0.49,
+      "both": 0.415
+    }
+  },
+  "scoring_seconds": 0.9812770918942988
+}

@@ -1,6 +1,6 @@
 # Task 6: frozen JSON-only pilot controller
 
-**Status:** active
+**Status:** done
 **Last verified:** 2026-11-07
 
 ## Design and authority
@@ -40,9 +40,9 @@ source files, baseline results, oracle labels, or held-out feedback.
 - [x] 2. Exercise real broker with deterministic fake responses (zero paid requests),
   confirm baseline, stagnation, export and no forbidden operation forwarding.
   Run pytest, lint, diff check; commit controller before any paid run.
-- [ ] 3. Launch all three runs detached with `data/pilots.log`; audit logs exclusive.
+- [x] 3. Launch all three runs detached with `data/pilots.log`; audit logs exclusive.
   Freeze prompt hash in run records. No implementation changes between runs.
-- [ ] 4. Trusted final scoring into `data/pilot-results.json`; write comparison in
+- [x] 4. Trusted final scoring into `data/pilot-results.json`; write comparison in
   existing `docs/design-docs/` and update index and main plan. Verify and commit.
 
 ## Review focus
@@ -52,6 +52,17 @@ and accidental held-out feedback must halt or remain bounded, never trigger retr
 alternate models, arbitrary execution, or checkpoint selection.
 
 ## Ledger
+
+- Final verification: 17 tests passed in 31.47 s, architecture lint PASS, diff
+  whitespace clean. Credential-value scan over src/scripts/tests/data/docs clean.
+  All three prompt hashes identical and conservative debit below 10000 credits.
+  Author self-review only; no independent reviewer requested. No subject edits.
+
+- Three frozen paid runs completed, no retry or provider failure. Conservative
+  total debit 288.28575 credits; reported usage 360600 input / 517 output tokens.
+  Final scoring after all runs, no feedback: negative result in all three vs B0.
+  Write-up and design-doc index updated. Corrected early commentary: runs 2/3 also
+  touched alpha, with mu_bar changes cancelling in final state.
 
 - Controller tests failed first (3 missing-implementation assertions), then passed
   with a real confined broker and deterministic fake model. Full suite 17 passed in

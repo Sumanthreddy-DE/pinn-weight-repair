@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-1-sol",
+  "seed": 2,
+  "prompt_sha256": "32ef1c76e00a8f506e22efcf8c9c54b76d0191e012b6e68e5f9ff6c2890c26bc",
+  "stop_reason": "stagnation",
+  "turns": 6,
+  "credits_debited": 96.096,
+  "usage": {
+    "prompt_tokens": 120202,
+    "completion_tokens": 182
+  },
+  "seconds": 27.979088205145672
+}

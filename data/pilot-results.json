@@ -1,0 +1,185 @@
+{
+  "B0": {
+    "scores": {
+      "dev": {
+        "K_pass": 0.812,
+        "G_pass": 0.568,
+        "both": 0.548
+      },
+      "test": {
+        "K_pass": 0.816,
+        "G_pass": 0.564,
+        "both": 0.548
+      },
+      "ood": {
+        "K_pass": 0.78,
+        "G_pass": 0.485,
+        "both": 0.44
+      }
+    },
+    "fixed_on_175": 0,
+    "broken_original_G_passes": 0,
+    "changed_scalars": 0,
+    "fraction_weights_changed": 0.0,
+    "K_change_points": 0.0
+  },
+  "B1": {
+    "scores": {
+      "dev": {
+        "K_pass": 0.774,
+        "G_pass": 0.588,
+        "both": 0.55
+      },
+      "test": {
+        "K_pass": 0.762,
+        "G_pass": 0.576,
+        "both": 0.53
+      },
+      "ood": {
+        "K_pass": 0.66,
+        "G_pass": 0.49,
+        "both": 0.415
+      }
+    },
+    "fixed_on_175": 30,
+    "broken_original_G_passes": 25,
+    "changed_scalars": 134659,
+    "fraction_weights_changed": 0.9980951110320496,
+    "K_change_points": -5.399999999999993
+  },
+  "B2": {
+    "scores": {
+      "dev": {
+        "K_pass": 0.936,
+        "G_pass": 0.9,
+        "both": 0.896
+      },
+      "test": {
+        "K_pass": 0.94,
+        "G_pass": 0.902,
+        "both": 0.9
+      },
+      "ood": {
+        "K_pass": 0.94,
+        "G_pass": 0.895,
+        "both": 0.885
+      }
+    },
+    "fixed_on_175": 167,
+    "broken_original_G_passes": 0,
+    "changed_scalars": 134916,
+    "fraction_weights_changed": 1.0,
+    "K_change_points": 12.4
+  },
+  "pilot-1": {
+    "scores": {
+      "dev": {
+        "K_pass": 0.812,
+        "G_pass": 0.566,
+        "both": 0.546
+      },
+      "test": {
+        "K_pass": 0.816,
+        "G_pass": 0.558,
+        "both": 0.542
+      },
+      "ood": {
+        "K_pass": 0.78,
+        "G_pass": 0.495,
+        "both": 0.445
+      }
+    },
+    "fixed_on_175": 1,
+    "broken_original_G_passes": 4,
+    "changed_scalars": 1,
+    "fraction_weights_changed": 7.412019330546414e-06,
+    "K_change_points": 0.0,
+    "run": {
+      "model": "gpt-6-1-sol",
+      "seed": 1,
+      "prompt_sha256": "32ef1c76e00a8f506e22efcf8c9c54b76d0191e012b6e68e5f9ff6c2890c26bc",
+      "stop_reason": "stagnation",
+      "turns": 6,
+      "credits_debited": 96.09375,
+      "usage": {
+        "prompt_tokens": 120196,
+        "completion_tokens": 157
+      },
+      "seconds": 30.435630541061983
+    }
+  },
+  "pilot-2": {
+    "scores": {
+      "dev": {
+        "K_pass": 0.796,
+        "G_pass": 0.536,
+        "both": 0.51
+      },
+      "test": {
+        "K_pass": 0.8,
+        "G_pass": 0.538,
+        "both": 0.51
+      },
+      "ood": {
+        "K_pass": 0.715,
+        "G_pass": 0.465,
+        "both": 0.405
+      }
+    },
+    "fixed_on_175": 11,
+    "broken_original_G_passes": 24,
+    "changed_scalars": 1,
+    "fraction_weights_changed": 7.412019330546414e-06,
+    "K_change_points": -1.5999999999999903,
+    "run": {
+      "model": "gpt-6-1-sol",
+      "seed": 2,
+      "prompt_sha256": "32ef1c76e00a8f506e22efcf8c9c54b76d0191e012b6e68e5f9ff6c2890c26bc",
+      "stop_reason": "stagnation",
+      "turns": 6,
+      "credits_debited": 96.096,
+      "usage": {
+        "prompt_tokens": 120202,
+        "completion_tokens": 182
+      },
+      "seconds": 27.979088205145672
+    }
+  },
+  "pilot-3": {
+    "scores": {
+      "dev": {
+        "K_pass": 0.726,
+        "G_pass": 0.464,
+        "both": 0.42
+      },
+      "test": {
+        "K_pass": 0.708,
+        "G_pass": 0.49,
+        "both": 0.426
+      },
+      "ood": {
+        "K_pass": 0.6,
+        "G_pass": 0.44,
+        "both": 0.355
+      }
+    },
+    "fixed_on_175": 17,
+    "broken_original_G_passes": 54,
+    "changed_scalars": 1,
+    "fraction_weights_changed": 7.412019330546414e-06,
+    "K_change_points": -10.799999999999999,
+    "run": {
+      "model": "gpt-6-1-sol",
+      "seed": 3,
+      "prompt_sha256": "32ef1c76e00a8f506e22efcf8c9c54b76d0191e012b6e68e5f9ff6c2890c26bc",
+      "stop_reason": "stagnation",
+      "turns": 6,
+      "credits_debited": 96.096,
+      "usage": {
+        "prompt_tokens": 120202,
+        "completion_tokens": 178
+      },
+      "seconds": 27.98616898013279
+    }
+  }
+}

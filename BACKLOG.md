@@ -12,7 +12,7 @@ Living list of open issues, deferred work, and known caveats. Updated each sessi
 - Mention by short slug in commit body (e.g. "Closes: my-issue-slug").
 - On close → move to **Done this session** with commit SHA.
 - End of session → user sweeps **Done** → **Archived** (one-line compress).
-- Last swept: **2026-11-05** (initialised).
+- Last swept: **2026-11-18** (cockpit tags applied).
 
 ---
 
@@ -24,7 +24,7 @@ _(none yet)_
 
 ## Open — S2 (UX gap, polish, deferred decisions)
 
-- [ ] **S2 · remote-visibility** — Decide public vs private GitHub remote before the first results are committed. Thesis repo is public; this one will hold copied thesis checkpoints and results — no unverifiable claims if public. (found 2026-11-05, claude-lab session)
+- [ ] **S2 · remote-visibility** [later · you] — Decide public vs private GitHub remote before the first results are committed. Thesis repo is public; this one will hold copied thesis checkpoints and results — no unverifiable claims if public. (found 2026-11-05, claude-lab session)
 
 ---
 
